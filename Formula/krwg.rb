@@ -3,7 +3,7 @@ class Krwg < Formula
   homepage "https://github.com/karawangdev/krwg"
   url "https://github.com/karawangdev/krwg/archive/refs/tags/v1.0.0.tar.gz"
   sha256 "7f907294dfcfa283364c106c6362b9846db44f000682d7d265f78716301cb853"
-  license "MIT"
+  license "AGPL-3.0-only"
 
   depends_on "karawangdev/tap/wang"
   depends_on "karawangdev/tap/kara"
