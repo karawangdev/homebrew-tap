@@ -1,8 +1,8 @@
 class Wang < Formula
   desc "Fast, offline-first programming language for CLI tools and tiny native binaries"
   homepage "https://github.com/karawangdev/wang"
-  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.174.tar.gz"
-  sha256 "7497ecc9ad19e4cd5b61447d8e884425f038c5a971016cfcfd87aa0d9ee2b02d"
+  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.175.tar.gz"
+  sha256 "fb418204ba65d1dcb4e45606af846ea33b6bcbb1317d32057190c1d499aa560b"
   license "AGPL-3.0-only"
 
   def install
