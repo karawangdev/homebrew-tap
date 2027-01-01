@@ -1,8 +1,8 @@
 class Wang < Formula
   desc "Fast, offline-first programming language for CLI tools and tiny native binaries"
   homepage "https://github.com/karawangdev/wang"
-  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.198.tar.gz"
-  sha256 "ab578fbef67fef39c8cd0a883da13cdb671d4a7f1d0c4d917885bc28552be128"
+  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.201.tar.gz"
+  sha256 "f8e9fcea5f23e3e5e2b96a395a44f7ea5b2823bc5098f873140bac082e16666b"
   license "AGPL-3.0-only"
 
   def install
@@ -15,8 +15,8 @@ class Wang < Formula
   end
 
   test do
-    assert_match "wangc 0.1.198", shell_output("#{bin}/wangc --version")
-    assert_match "wang 0.1.198", shell_output("#{bin}/wang version")
+    assert_match "wangc 0.1.201", shell_output("#{bin}/wangc --version")
+    assert_match "wang 0.1.201", shell_output("#{bin}/wang version")
     assert_predicate bin/"wang_ir", :executable?
     assert_predicate bin/"wang_lsp", :executable?
     assert_predicate bin/"wang_fmt", :executable?
