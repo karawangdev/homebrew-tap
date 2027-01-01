@@ -1,21 +1,22 @@
 class Wang < Formula
   desc "Fast, offline-first programming language for CLI tools and tiny native binaries"
   homepage "https://github.com/karawangdev/wang"
-  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.191.tar.gz"
-  sha256 "ef79c5ce00cbe0e728aa3a7a66cff7be873b623bc10920b5d4d2741830ddcd90"
+  url "https://github.com/karawangdev/wang/archive/refs/tags/v0.1.198.tar.gz"
+  sha256 "ab578fbef67fef39c8cd0a883da13cdb671d4a7f1d0c4d917885bc28552be128"
   license "AGPL-3.0-only"
 
   def install
     system "make", "wangc"
     bin.install "wangc"
-    %w[wang_ir wang_lsp wang_fmt wang_pkg wang_test].each do |tool|
-      system "./wangc", "build", "--strip", "tools/#{tool}.wg", "-o", tool
+    %w[wang wang_ir wang_lsp wang_fmt wang_pkg wang_test].each do |tool|
+      system "./wangc", "build", "--strip", "tools/{tool}.wg", "-o", tool
       bin.install tool
     end
   end
 
   test do
-    assert_match "wangc 0.1.191", shell_output("#{bin}/wangc --version")
+    assert_match "wangc 0.1.198", shell_output("#{bin}/wangc --version")
+    assert_match "wang 0.1.198", shell_output("#{bin}/wang version")
     assert_predicate bin/"wang_ir", :executable?
     assert_predicate bin/"wang_lsp", :executable?
     assert_predicate bin/"wang_fmt", :executable?
